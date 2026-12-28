@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.venv/
+venv/
+.DS_Store
+catboost_info/
+
+# Generated Colab outputs, not the curated files under data/ and Results/
+/crop_prediction_dataset_ap_telangana.csv
+/model_comparison.csv
+/accuracy_comparison.png
+/performance_metrics.png
+/confusion_matrix.png
+/classification_report.txt
+/AgroML_Results.zip

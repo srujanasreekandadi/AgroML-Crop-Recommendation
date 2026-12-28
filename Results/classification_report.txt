@@ -1,0 +1,15 @@
+AgroML - Classification Report
+==================================================
+Best Model: Random Forest
+
+              precision    recall  f1-score   support
+      cotton       0.97      0.99      0.98        90
+   groundnut       0.96      1.00      0.98       462
+       maize       1.00      0.99      1.00      1037
+       paddy       0.97      1.00      0.98       799
+      pulses       0.99      0.98      0.99       906
+   sugarcane       1.00      0.89      0.94       246
+
+    accuracy                           0.98      3540
+   macro avg       0.98      0.98      0.98      3540
+weighted avg       0.98      0.98      0.98      3540
